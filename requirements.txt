@@ -1,0 +1,13 @@
+discord.py
+python-dotenv
+aiohttp
+sqlalchemy
+pandas
+matplotlib
+pillow
+mcstatus
+requests
+pyparsing
+websockets
+regex
+cloudscraper   # если ещё нужен для чего-то, но не для Aternos
