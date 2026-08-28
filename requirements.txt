@@ -10,4 +10,4 @@ requests
 pyparsing
 websockets
 regex
-cloudscraper   # если ещё нужен для чего-то, но не для Aternos
+cloudscraper
